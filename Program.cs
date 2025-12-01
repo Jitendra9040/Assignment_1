@@ -18,7 +18,7 @@ namespace Assignment_1
                 total = total + transactions[i];
             }
             Console.WriteLine("Total transactions: " + total);
-            Console.WriteLine("\nDeveloped by: Kuldeep Singh (MCA 2nd Year - Sec C)\nRoll No: 2484200103");
+            Console.WriteLine("\nDeveloped by: Jitendra Kumar (MCA 2nd Year - Sec C)\nRoll No: 2484200086");
         }
     }
 
@@ -35,7 +35,7 @@ namespace Assignment_1
             }
             float avg = total / scores.Length;
             Console.WriteLine("My average scores: " + avg);
-            Console.WriteLine("\nDeveloped by: Kuldeep Singh (MCA 2nd Year - Sec C)\nRoll No: 2484200103");
+            Console.WriteLine("\nDeveloped by: Jitendra Kumar (MCA 2nd Year - Sec C)\nRoll No: 2484200086");
         }
     }
 
@@ -54,7 +54,7 @@ namespace Assignment_1
                 }
             }
             Console.WriteLine("Biggest number: " + biggest);
-            Console.WriteLine("\nDeveloped by: Kuldeep Singh (MCA 2nd Year - Sec C)\nRoll No: 2484200103");
+            Console.WriteLine("\nDeveloped by: Jitendra Kumar (MCA 2nd Year - Sec C)\nRoll No: 2484200086");
         }
     }
 
@@ -79,7 +79,7 @@ namespace Assignment_1
             }
             Console.WriteLine("Even numbers: " + even);
             Console.WriteLine("Odd numbers: " + odd);
-            Console.WriteLine("\nDeveloped by: Kuldeep Singh (MCA 2nd Year - Sec C)\nRoll No: 2484200103");
+            Console.WriteLine("\nDeveloped by: Jitendra Kumar (MCA 2nd Year - Sec C)\nRoll No: 2484200086");
         }
     }
 
@@ -94,7 +94,7 @@ namespace Assignment_1
             {
                 Console.WriteLine(searchHistory[i]);
             }
-            Console.WriteLine("\nDeveloped by: Kuldeep Singh (MCA 2nd Year - Sec C)\nRoll No: 2484200103");
+            Console.WriteLine("\nDeveloped by: Jitendra Kumar (MCA 2nd Year - Sec C)\nRoll No: 2484200086");
         }
     }
 
@@ -112,7 +112,7 @@ namespace Assignment_1
                 measurements[i] = measurements[i] * factor;
                 Console.WriteLine(measurements[i]);
             }
-            Console.WriteLine("\nDeveloped by: Kuldeep Singh (MCA 2nd Year - Sec C)\nRoll No: 2484200103");
+            Console.WriteLine("\nDeveloped by: Jitendra Kumar (MCA 2nd Year - Sec C)\nRoll No: 2484200086");
         }
     }
 
@@ -140,7 +140,7 @@ namespace Assignment_1
             {
                 Console.WriteLine("not there");
             }
-            Console.WriteLine("\nDeveloped by: Kuldeep Singh (MCA 2nd Year - Sec C)\nRoll No: 2484200103");
+            Console.WriteLine("\nDeveloped by: Jitendra Kumar (MCA 2nd Year - Sec C)\nRoll No: 2484200086");
         }
     }
 
@@ -153,7 +153,7 @@ namespace Assignment_1
             Array.Sort(grades);
             int second = grades[1];
             Console.WriteLine("second smallest: " + second);
-            Console.WriteLine("\nDeveloped by: Kuldeep Singh (MCA 2nd Year - Sec C)\nRoll No: 2484200103");
+            Console.WriteLine("\nDeveloped by: Jitendra Kumar (MCA 2nd Year - Sec C)\nRoll No: 2484200086");
         }
     }
 
@@ -179,7 +179,7 @@ namespace Assignment_1
             {
                 Console.WriteLine(n);
             }
-            Console.WriteLine("\nDeveloped by: Kuldeep Singh (MCA 2nd Year - Sec C)\nRoll No: 2484200103");
+            Console.WriteLine("\nDeveloped by: Jitendra Kumar (MCA 2nd Year - Sec C)\nRoll No: 2484200086");
         }
     }
 
@@ -202,7 +202,7 @@ namespace Assignment_1
                     }
                 }
             }
-            Console.WriteLine("\nDeveloped by: Kuldeep Singh (MCA 2nd Year - Sec C)\nRoll No: 2484200103");
+            Console.WriteLine("\nDeveloped by: Jitendra Kumar (MCA 2nd Year - Sec C)\nRoll No: 2484200086");
         }
     }
 }
